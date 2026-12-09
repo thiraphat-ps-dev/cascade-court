@@ -2,6 +2,8 @@
 
 Which CSS rule wins, and why? Paste HTML and CSS, click an element, and every rule that competed for each of its properties is put on trial: the winner, the losers, and the exact step of the cascade that decided each case.
 
+**Live:** https://thiraphat-ps-dev.github.io/cascade-court/
+
 One HTML file. No build step, no dependencies, no network requests.
 
 ## What you get
